@@ -1,0 +1,201 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: Arial, sans-serif;
+}
+
+body {
+ background-color: #ffffff;
+}
+
+.zedaheaderi {
+ background: linear-gradient(135deg, #ff8f70, #ff525d);
+ min-height: 500px;
+ border-bottom-left-radius: 100px;
+ padding: 40px 80px;
+ color: #ffffff;
+ text-align: center;
+}
+
+.navigacia {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ max-width: 1100px;
+ margin: 0 auto 80px auto;
+}
+
+.logobr {
+ font-size: 28px;
+ font-weight: bold;
+}
+
+.meniulinkebi span, .loginlinki {
+ margin: 0 15px;
+ cursor: pointer;
+ opacity: 0.85;
+ font-size: 15px;
+}
+
+.signupknopka {
+ background-color: #ffffff;
+ color: #ff525d;
+ border: none;
+ padding: 10px 25px;
+ border-radius: 20px;
+ font-weight: bold;
+ cursor: pointer;
+}
+
+.headerishigthevsi {
+ max-width: 800px;
+ margin: 0 auto;
+}
+
+.headerisatauri {
+ font-size: 42px;
+ margin-bottom: 15px;
+}
+
+.headeriteqsti {
+ font-size: 16px;
+ opacity: 0.9;
+ margin-bottom: 35px;
+}
+
+.headeriknopkebi button {
+ padding: 12px 22px;
+ border-radius: 25px;
+ font-weight: bold;
+ font-size: 14px;
+ margin: 0 8px;
+ cursor: pointer;
+}
+
+.ufasoknopka {
+ background-color: #ffffff;
+ color: #ff525d;
+ border: none;
+}
+
+.metisknopka {
+ background: none;
+ color: #ffffff;
+ border: 1px solid #ffffff;
+}
+
+.shuaseqcia {
+ padding: 100px 8px;
+ max-width: 1100px;
+ margin: 0 auto;
+}
+
+.shuadatauri {
+ text-align: center;
+ color: #1f3f5b;
+ font-size: 28px;
+ margin-bottom: 60px;
+}
+
+.shuakontenti {
+ display: flex;
+ align-items: center;
+ gap: 40px;
+}
+
+.teqstebisbloki {
+ flex: 1;
+}
+
+.patarasatauri {
+ color: #1f3f5b;
+ font-size: 20px;
+ margin-bottom: 15px;
+}
+
+.paragrafi {
+ color: #4b5862;
+ font-size: 15px;
+ line-height: 1.6;
+ margin-bottom: 40px;
+}
+
+.suratisbloki {
+ flex: 1;
+ display: flex;
+ justify-content: center;
+}
+
+.grafika {
+ width: 100%;
+ max-width: 450px;
+ height: 350px;
+ background: linear-gradient(#2d2e40, #3f4164);
+ border-radius: 12px;
+}
+
+.qvedaseqcia {
+ background: linear-gradient(135deg, #2c2d3f, #3f4164);
+ border-top-right-radius: 100px;
+ border-bottom-left-radius: 100px;
+ margin-top: 100px;
+ padding: 60px 8px;
+ color: #ffffff;
+}
+
+.qvedakontenti {
+ max-width: 1100px;
+ margin: 0 auto;
+ display: flex;
+ align-items: center;
+ gap: 50px;
+}
+
+.telefonebisbloki {
+ flex: 1;
+ position: relative;
+ height: 260px;
+}
+
+.telefoni1 {
+ width: 180px;
+ height: 320px;
+ background-color: #ff525d;
+ border-radius: 20px;
+ position: absolute;
+ top: -120px;
+ left: 20px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 24px;
+ font-weight: bold;
+ border: 6px solid #2c2d3f;
+}
+
+.telefoni2 {
+ width: 140px;
+ height: 260px;
+ background-color: #ffffff;
+ border-radius: 15px;
+ position: absolute;
+ top: -60px;
+ left: 160px;
+ border: 4px solid #2c2d3f;
+}
+
+.infrateqsti {
+ flex: 1;
+}
+
+.infrasatauri {
+ font-size: 32px;
+ margin-bottom: 20px;
+}
+
+.infraparagrafi {
+ font-size: 15px;
+ line-height: 1.6;
+ opacity: 0.8;
+}
